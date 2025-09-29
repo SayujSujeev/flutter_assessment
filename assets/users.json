@@ -1,0 +1,11 @@
+{
+  "data": [
+    {"id": 1, "first_name": "John", "last_name": "Doe", "avatar": "https://i.pravatar.cc/150?img=1"},
+    {"id": 2, "first_name": "Jane", "last_name": "Doe", "avatar": "https://i.pravatar.cc/150?img=2"},
+    {"id": 3, "first_name": "Alice", "last_name": "Smith", "avatar": "https://i.pravatar.cc/150?img=3"},
+    {"id": 4, "first_name": "Bob", "last_name": "Brown", "avatar": "https://i.pravatar.cc/150?img=4"},
+    {"id": 5, "first_name": "Charlie", "last_name": "Johnson", "avatar": "https://i.pravatar.cc/150?img=5"}
+  ]
+}
+
+
